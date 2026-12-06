@@ -8,4 +8,6 @@ Benchmarks for physics in VWM
 
   Interesting paper ideas to extend
   1. Reinforcement Learning for VLAs Requires Updating Only a Single Layer, 2026
+  2. [VLA-MBPO](https://openreview.net/pdf?id=yKQ8GrwEhr)
+  3. 
 
