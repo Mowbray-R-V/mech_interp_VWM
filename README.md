@@ -5,6 +5,14 @@ Benchmarks for physics in VWM
 4. [Physics-IQ Verified](https://physics-iq-verified.anates.ai/?listing=leaderboard&track=i2v&score=relative&sampling=single&cost=normalized)     
 5. [Midcentury MC-PhysBench, october 2026](https://www.midcentury.xyz/blog/mc-physbench)
 
+Recent paper on probing VWM/VFM (papers citing PEZ paper )
+1. 
+
+
+
+
+
+
 
   Interesting paper ideas to extend
   1. Reinforcement Learning for VLAs Requires Updating Only a Single Layer, 2026
